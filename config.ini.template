@@ -1,0 +1,37 @@
+[General]
+; 游戏窗口分辨率
+screen_resolution = 1920x1080
+; 图片识别的置信度阈值
+confidence_threshold = 0.8
+; 点击操作后的延迟时间(秒)
+click_delay = 0.5
+; 状态检查的时间间隔(秒)
+check_interval = 1.0
+
+[Recognition]
+; 模板匹配方法
+; 可选值: cv2.TM_CCOEFF_NORMED, cv2.TM_CCORR_NORMED, cv2.TM_SQDIFF_NORMED
+template_match_method = cv2.TM_CCOEFF_NORMED
+; 缩放因子，用于调整模板匹配的精度
+scale_factor = 1.0
+
+[Training]
+; 训练相关配置
+max_training_days = 365
+; 体力阈值，低于此值时优先休息
+stamina_threshold = 30
+; 训练成功率低于此值时更换训练项目
+success_rate_threshold = 0.6
+
+[Race]
+; 比赛相关配置
+; 是否自动跳过比赛
+skip_race = true
+; 比赛优先级配置
+race_priority = 胜利 > 经验 > 奖金
+
+[Character]
+; 角色属性配置
+max_attribute_value = 100
+; 技能学习优先级
+skill_priority = 速度 > 耐力 > 力量 > 意志力 > 智力

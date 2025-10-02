@@ -1,0 +1,146 @@
+{
+    "training_plan": [
+        {
+            "day": 1,
+            "activity": "训练",
+            "type": "速度",
+            "intensity": "高",
+            "target_attribute": "speed",
+            "priority": 1
+        },
+        {
+            "day": 2,
+            "activity": "训练",
+            "type": "体力",
+            "intensity": "中",
+            "target_attribute": "stamina",
+            "priority": 2
+        },
+        {
+            "day": 3,
+            "activity": "训练",
+            "type": "力量",
+            "intensity": "高",
+            "target_attribute": "power",
+            "priority": 3
+        },
+        {
+            "day": 4,
+            "activity": "比赛",
+            "type": "初级",
+            "target": "胜利",
+            "race_name": "新手挑战赛",
+            "priority": 4
+        },
+        {
+            "day": 5,
+            "activity": "休息",
+            "type": "普通",
+            "intensity": "低",
+            "recovery": 20,
+            "priority": 5
+        },
+        {
+            "day": 6,
+            "activity": "训练",
+            "type": "智力",
+            "intensity": "中",
+            "target_attribute": "intelligence",
+            "priority": 6
+        },
+        {
+            "day": 7,
+            "activity": "训练",
+            "type": "意志力",
+            "intensity": "高",
+            "target_attribute": "guts",
+            "priority": 7
+        },
+        {
+            "day": 8,
+            "activity": "比赛",
+            "type": "中级",
+            "target": "前三名",
+            "race_name": "春季锦标赛",
+            "priority": 8
+        },
+        {
+            "day": 9,
+            "activity": "训练",
+            "type": "速度",
+            "intensity": "高",
+            "target_attribute": "speed",
+            "priority": 9
+        },
+        {
+            "day": 10,
+            "activity": "训练",
+            "type": "体力",
+            "intensity": "高",
+            "target_attribute": "stamina",
+            "priority": 10
+        }
+    ],
+    "attributes": {
+        "speed": 50,
+        "stamina": 40,
+        "power": 30,
+        "guts": 35,
+        "intelligence": 45,
+        "max_speed": 100,
+        "max_stamina": 100,
+        "max_power": 100,
+        "max_guts": 100,
+        "max_intelligence": 100
+    },
+    "skills": [
+        {
+            "name": "起跑技巧",
+            "level": 1,
+            "priority": 1,
+            "target_attribute": "speed"
+        },
+        {
+            "name": "弯道技巧",
+            "level": 1,
+            "priority": 2,
+            "target_attribute": "guts"
+        },
+        {
+            "name": "直线加速",
+            "level": 1,
+            "priority": 3,
+            "target_attribute": "power"
+        },
+        {
+            "name": "持久奔跑",
+            "level": 1,
+            "priority": 4,
+            "target_attribute": "stamina"
+        },
+        {
+            "name": "战术意识",
+            "level": 1,
+            "priority": 5,
+            "target_attribute": "intelligence"
+        }
+    ],
+    "strategy": {
+        "training": {
+            "stamina_threshold": 20,
+            "max_consecutive_training": 3,
+            "rest_when_injured": true,
+            "attribute_balance": false
+        },
+        "race": {
+            "skip_race": true,
+            "race_selection": "highest_reward",
+            "min_energy_for_race": 50
+        },
+        "skill_learning": {
+            "priority_based": true,
+            "max_skills": 10,
+            "auto_upgrade": true
+        }
+    }
+}
